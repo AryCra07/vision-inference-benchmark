@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.python-version
+
+# Build / packaging
+build/
+dist/
+site/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+conda-env/
+.mamba/
+.conda/
+
+# Caches / test / type check
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter / editor
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs / runtime
+*.log
+logs/
+
+# Local benchmark outputs
+benchmark_results/
+artifacts/
+outputs/
+tmp/
+temp/
+
+# Model weights / dataset caches
+TorchHub/
+.cache/torch/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Datasets (keep placeholder docs if needed)
+dataset/
+!dataset/.gitkeep
+!dataset/README.md
+
+# Environment / secrets
+.env
+.env.*
+*.secret
+*.key
+
+# OS / shell leftovers
+nohup.out
